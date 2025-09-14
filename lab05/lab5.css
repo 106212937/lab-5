@@ -1,0 +1,98 @@
+/*
+	//span {font-size : 2em;}
+	//span {font-size : 0.5em;}
+	//span {font-size : 200%;}
+	//span {font-size : 20px;}
+	//span {font-size : 10ex;}
+	//span {color: #ff0080;}
+	//span {color : #FC0;}
+	//span {color : green;}
+*/
+    .purple{
+        color: purple;
+    }
+
+    .green{
+        color: green;
+    }
+
+    .red{
+        color: red;
+    }
+
+    .special{
+        color: orange;
+    }
+
+header {
+    border: 1px solid blue;
+    border-radius: 14px;
+    margin: 0.5em;
+    padding: 0.5em;
+    background-color: pink;
+    text-align: center;
+}
+
+
+aside {
+border: 4px inset pink;
+    border-radius: 14px;
+    background: pink;
+    margin: 1em;
+    padding: 1em;
+    width: 20%;
+    float: right;
+    box-shadow: 10px 10px 5px gray;
+}
+    
+/* navigation bar styles */
+nav a {
+  display: inline-block;       /* Makes them behave like buttons */
+  border: 1px solid #999;      /* Gray border */
+  padding: 6px 12px;           /* Space inside the box */
+  margin-right: 5px;           /* Small gap between boxes */
+  text-decoration: none;       /* Remove underline */
+  color: black;                /* Text color */
+  background-color: #f9f9f9;   /* Light background */
+  font-size: 14px;
+}
+
+/* Change color on hover */
+nav a:hover {
+  background-color: #e0e0e0;   /* Darker gray when hovered */
+  border-color: #666;          /* Darker border */
+}
+
+
+
+
+    /* table styles */
+table {
+  border-collapse: collapse;   /* Merge borders */
+  width: 10%;                  /* Adjust width */
+  margin: 10px 0;              /* Some spacing around table */
+}
+
+/* Borders for all cells */
+table, th, td {
+  border: 1px solid black;
+}
+
+/* Padding + alignment */
+th, td {
+  padding: 6px;
+  text-align: center;
+}
+
+a12 {
+    clear: both;
+    text-align: center;
+}
+
+/* Style caption */
+caption {
+  caption-side: top;    /* Keep caption on top */
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
